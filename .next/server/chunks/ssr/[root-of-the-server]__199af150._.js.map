@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/jasvi/OneDrive/Desktop/NextJS/basic_project/src/app/products/product-details/%5Bproduct-slug%5D/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nfunction page({params}) {\r\n  return (\r\n    <div>\r\n        <h1 className='text-center text-3xl'>{params.product_slug} Detail page</h1>\r\n    </div>\r\n  )\r\n}\r\n\r\nexport default page"],"names":[],"mappings":";;;;AAAA;;;AAEA,SAAS,KAAK,EAAC,MAAM,EAAC;IACpB,qBACE,8OAAC;kBACG,cAAA,8OAAC;YAAG,WAAU;;gBAAwB,OAAO,YAAY;gBAAC;;;;;;;;;;;;AAGlE;uCAEe","debugId":null}}]
+}

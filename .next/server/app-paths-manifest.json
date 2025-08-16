@@ -1,0 +1,8 @@
+{
+  "/about/page": "app/about/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/products/page": "app/products/page.js",
+  "/products/product-details/[id]/page": "app/products/product-details/[id]/page.js"
+}

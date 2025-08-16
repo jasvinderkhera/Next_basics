@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/jasvi/OneDrive/Desktop/NextJS/basic_project/src/app/products/page.jsx"],"sourcesContent":["import React from 'react'\r\nimport Link from 'next/link'\r\n\r\n\r\nexport default async function Page() {\r\n    const res = await fetch('https://dummyjson.com/products', {cache: \"no-store\"})\r\n    const products = await res.json()\r\n  return (\r\n    <div>\r\n       \r\n    </div>\r\n  )\r\n}\r\n"],"names":[],"mappings":";;;;AAAA;AACA;;;;AAGe,eAAe;IAC1B,MAAM,MAAM,MAAM,MAAM,kCAAkC;QAAC,OAAO;IAAU;IAC5E,MAAM,WAAW,MAAM,IAAI,IAAI;IACjC,qBACE,8OAAC;;;;;AAIL","debugId":null}}]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/jasvi/OneDrive/Desktop/NextJS/basic_project/src/app/about/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nfunction About() {\r\n  return (\r\n    <div><h1 className='text-3xl text-center'>About</h1></div>\r\n  )\r\n}\r\n\r\nexport default About"],"names":[],"mappings":";;;;AAAA;;;AAEA,SAAS;IACP,qBACE,8OAAC;kBAAI,cAAA,8OAAC;YAAG,WAAU;sBAAuB;;;;;;;;;;;AAE9C;uCAEe","debugId":null}}]
+}
